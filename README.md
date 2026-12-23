@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hacker-agents.svg" width="100%" alt="Animated pixel-art banner: a coder in a hoodie types agent code at a retro monitor, and small robot agents come out of the screen one by one and connect into a graph labelled planner, retriever, critic and evaluator." />
+</p>
+
 ## Hi, I'm Nilay
 
 2nd-year B.Tech CSE student at Graphic Era Hill University, Bhimtal (2025–2029).

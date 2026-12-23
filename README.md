@@ -15,7 +15,7 @@ I build LLM agents, and I measure whether a change actually made them better.
 | [Minty](https://github.com/nilay007hckkr/Minty) | LangGraph corrective-RAG assistant with a groundedness validator; FastAPI, Redis, Docker, mocked-LLM tests in CI | Answered all 8 in-scope questions and refused all 4 out-of-scope ones in 3 of 3 runs |
 | [SANJEEVNI](https://github.com/Cmay003/SIH-2026) | AI + IoT disaster early-warning prototype; I owned the backend, ML models and AI pipelines | 1st place, Smart India Hackathon 2026 internal round (400+ participants) |
 | [Anyshare](https://github.com/nilay007hckkr/Anyshare) | C++17 file-transfer engine (3-person team; I wrote the core): binary protocol over POSIX TCP, CRC-32 acks, reconnect-and-resume | 2 GiB over loopback in 2.3 s at 4.9 MB peak memory |
-| [Samvad](https://github.com/nilay007hckkr/Samvad) | Offline Indian Sign Language Android app (team project): MediaPipe + DTW sign matching, on-device Gemma for EN/HI text | 80.1% top-1 on a 110-sign INCLUDE subset |
+| [Samvad](https://github.com/nilay007hckkr/Samvad) | Offline Indian Sign Language Android app (2-person team): MediaPipe + DTW sign matching, on-device Gemma for EN/HI text | 80.1% top-1 on a 110-sign INCLUDE subset |
 | [BaseLine (Hindsight)](https://github.com/nilay007hckkr/BaseLine) | Cited "why was this built this way?" answers and change-impact predictions from a repo's git, PR and issue history | Impact predictions replayed on 3 public repos against baselines |
 
 ### Achievements
